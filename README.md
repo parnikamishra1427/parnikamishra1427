@@ -22,3 +22,4 @@ A bare-metal data logger on an STM32 Nucleo board.
 ## 📫 Connect with me
 
 - GitHub: [@parnikamishra1427](https://github.com/parnikamishra1427)
+- Linkedin (https://www.linkedin.com/in/parnika-mishra-628476304/)
