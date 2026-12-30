@@ -23,6 +23,7 @@ A bare-metal data logger on an STM32 Nucleo board.
    2. Bearing Wear
    3. Belt Slip
    4. Misalignment
+   
 -The Random Forest model achieved 75% test accuracy, showing promising initial results.
 
 ## 🛠️ Skills and tools
