@@ -6,7 +6,7 @@ I enjoy working on embedded systems: writing firmware that talks to real hardwar
 
 ### Embedded System
 
-### [STM32 Environmental Sensor Data Logger](https://github.com/parnikamishra1427/STM32-Environmental-Sensor-Data-Logger)
+### STM32 Microcontroller [STM32 Environmental Sensor Data Logger](https://github.com/parnikamishra1427/STM32-Environmental-Sensor-Data-Logger)
 
 A bare-metal data logger on an STM32 Nucleo board.
 
