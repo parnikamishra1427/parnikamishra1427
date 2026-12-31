@@ -31,8 +31,10 @@ A bare-metal data logger on an STM32 Nucleo board.
 - **Languages:** C, Python
 - **Embedded:** STM32 HAL/CMSIS, STM32CubeIDE
 - **Protocols:** I2C, SPI, UART
+- **Python libraries:** NumPy, Pandas, Scikit-learn, Matplotlib, SoundFile
+- **Development environments:** Google Colab
 - **Testing and debugging:** GitHub Actions, PulseView, logic analyzer
-
+- 
 ## 📫 Connect with me
 
 - GitHub: [@parnikamishra1427](https://github.com/parnikamishra1427)
